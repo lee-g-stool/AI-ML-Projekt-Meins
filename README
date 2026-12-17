@@ -7,6 +7,7 @@ python -m venv .venv
 pip install fastapi
 pip install uvicorn
 pip install python-dotenv
+pip install httpx
 
 #server starten
 uvicorn 01_FastApi.main:app
