@@ -1,0 +1,14 @@
+#Vorbereitungen über Terminal
+#.venv erstellen
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+#fastapi und uvicorn installieren
+pip install fastapi
+pip install uvicorn
+pip install python-dotenv
+
+#server starten
+uvicorn 01_FastApi.main:app
+
+
